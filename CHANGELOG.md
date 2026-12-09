@@ -1,8 +1,12 @@
 # Changelog
 
+## SemVer v0.1.1
+
+- 2026-12-09 (b94bbf1): feat: add first draft
+
 ## SemVer v0.1.0
 
-- 2026-12-09 (572bbc0): initial commit
+- 2026-12-09 (f2878f3): initial commit
 
 ## Unreleased
 

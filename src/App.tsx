@@ -1,18 +1,21 @@
 import { useState } from 'react';
+import { Game } from './components/Game';
+import { PuzzlePicker } from './components/PuzzlePicker';
+import { puzzles } from './data/puzzles';
+import { loadFoundWords } from './hooks/useFoundWords';
 
 export default function App() {
-  const [count, setCount] = useState(0);
+  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const selected = puzzles.find((puzzle) => puzzle.id === selectedId);
 
+  if (selected) {
+    return <Game key={selected.id} puzzle={selected} onBack={() => setSelectedId(null)} />;
+  }
   return (
-    <div className="container">
-      <h1>Willkommen bei WortWabe</h1>
-      <p className="subtitle">Ein Kreuzworträtsel im Stil der Buchstabiene von Die ZEIT.</p>
-      <div className="counter-box">
-        <p>Aktueller Zählerstand: <strong>{count}</strong></p>
-        <button onClick={() => setCount(count + 1)}>
-          Klick mich (+1)
-        </button>
-      </div>
-    </div>
+    <PuzzlePicker
+      puzzles={puzzles}
+      onSelect={(puzzle) => setSelectedId(puzzle.id)}
+      loadFound={loadFoundWords}
+    />
   );
 }

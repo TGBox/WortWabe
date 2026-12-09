@@ -1,0 +1,8 @@
+# Wörter, die nie vorkommen sollen (Eigennamen, Abkürzungen, Unpassendes).
+# Ein Wort pro Zeile, Groß-/Kleinschreibung egal.
+ADAM
+EMMA
+SASCHA
+WILLI
+HERA
+MED
