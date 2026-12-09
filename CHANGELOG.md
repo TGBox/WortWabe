@@ -1,8 +1,12 @@
 # Changelog
 
+## SemVer v0.2.0
+
+- 2026-12-09 (d7883fd): feat: add 50 new levels
+
 ## SemVer v0.1.1
 
-- 2026-12-09 (b94bbf1): feat: add first draft
+- 2026-12-09 (452a514): feat: add first draft
 
 ## SemVer v0.1.0
 
