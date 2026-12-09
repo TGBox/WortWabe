@@ -1,7 +1,7 @@
 {
   "name": "wortwabe",
   "private": true,
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "description": "Ein Kreuzworträtsel im Stil der Buchstabiene von Die ZEIT.",
   "scripts": {
@@ -19,15 +19,20 @@
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "typescript": "^5.7.2",
-    "vite": "^6.0.0",
-    "vitest": "^3.0.0",
-    "jsdom": "^26.0.0",
-    "eslint": "^9.15.0",
-    "prettier": "^3.4.0",
+    "@eslint/js": "^9.39.5",
+    "@testing-library/react": "^16.1.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@vitejs/plugin-react": "^4.3.4",
-    "@testing-library/react": "^16.1.0"
+    "eslint": "^9.15.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.0",
+    "jsdom": "^26.0.0",
+    "prettier": "^3.4.0",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.75.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
   }
 }
