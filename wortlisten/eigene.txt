@@ -1,0 +1,3 @@
+# Eigene Wörter, die zusätzlich gelten sollen. Ein Wort pro Zeile, Groß-/Kleinschreibung egal.
+# Nach einer Änderung: neues Rätsel mit `npm run raetsel:neu` erzeugen.
+# (Bestehende Rätsel ändern sich nicht automatisch.)

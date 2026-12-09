@@ -1,0 +1,13 @@
+{
+  "id": "001-sprache",
+  "title": "Sprache",
+  "letters": "SPRCHE",
+  "center": "A",
+  "words": [
+    "AAS", "ARCHE", "ASCHE", "HAAR", "HAARE", "HARSCH", "HASE", "HASS",
+    "PAAR", "PAARE", "RACHE", "RASER", "RASSE", "SACHE", "SCHAR", "SPRACHE"
+  ],
+  "bonus": [
+    { "word": "SCHAH", "note": "Ein Herrscher in der Wabe!", "extraPoints": 3 }
+  ]
+}
